@@ -2,6 +2,8 @@
 
 **Website: [liqsonar.com](https://liqsonar.com) · Docs: [liqsonar.com/api-docs#mcp](https://liqsonar.com/api-docs#mcp)**
 
+[![Crypto liquidations 24h](https://liqsonar.com/badge/liquidations.svg?style=flat)](https://liqsonar.com/liquidations) [![BTC liquidations 24h](https://liqsonar.com/badge/liquidations.svg?style=flat&coin=btc)](https://liqsonar.com/liquidations/btc) [![ETH liquidations 24h](https://liqsonar.com/badge/liquidations.svg?style=flat&coin=eth)](https://liqsonar.com/liquidations/eth)
+
 <img src="assets/logo.png" alt="LiqSonar" width="96" align="right">
 
 Live crypto futures market data for Claude, ChatGPT, Cursor, Gemini CLI and other MCP clients: order-flow signals, detected pumps and dumps, estimated liquidation levels, large order book walls and a cross-exchange verdict on whether price moves with or against the order flow.
